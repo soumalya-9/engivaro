@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="326" viewBox="0 0 1000 326" role="img" aria-labelledby="title description">
+  <title id="title">Engivaro</title>
+  <desc id="description">Engineer your future. The Engivaro mark against a navy engineering grid.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse" x="14" y="9">
+      <path d="M28 0H0V28" fill="none" stroke="#283C65" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="324" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#091329" d="M0 0h1000v326H0z"/>
+    <path fill="#0D1B37" d="M569 0h431v326H436z"/>
+    <path fill="url(#grid)" d="M569 0h431v326H436z"/>
+    <path d="M569 0 436 326" stroke="#233761" stroke-width="1"/>
+    <path d="M0 0h1000v5H0z" fill="#3158E8"/>
+    <rect x="61" y="56" width="38" height="4" rx="2" fill="#6183FF"/>
+    <text x="60" y="154" fill="#F6F8FF" font-family="Arial, Helvetica, sans-serif" font-size="83" font-weight="700" letter-spacing="-4">Engivaro</text>
+    <text x="65" y="214" fill="#C3CFFF" font-family="Arial, Helvetica, sans-serif" font-size="36">Engineer your future.</text>
+    <path d="M65 270h367" stroke="#273756" stroke-width="1"/>
+    <g fill="none" stroke-width="2">
+      <path d="M541 215h64l36-36h72M849 147h58l34-34h59M845 207h32l44 44h79M658 43v44l64 64M774 219v57h88" stroke="#4969BD"/>
+      <circle cx="774" cy="163" r="115" stroke="#2B4380" stroke-dasharray="2 7"/>
+      <circle cx="774" cy="163" r="97" stroke="#2B4380"/>
+      <circle cx="774" cy="163" r="83" stroke="#3158E8"/>
+    </g>
+    <g fill="#91A9FF">
+      <circle cx="605" cy="215" r="4"/>
+      <circle cx="658" cy="87" r="4"/>
+      <circle cx="907" cy="147" r="4"/>
+      <circle cx="921" cy="251" r="4"/>
+      <circle cx="862" cy="276" r="4"/>
+    </g>
+    <g transform="translate(712 101) scale(1.72)">
+      <path d="M19 2H53Q70 2 70 19V53Q70 70 53 70H19Q2 70 2 53V19Q2 2 19 2Z" fill="#FFFFFF"/>
+      <path d="M36 24 23 54M36 24 49 54M25 40H47M36 14v4M36 24m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0" fill="none" stroke="#3158E8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="324" rx="25" fill="none" stroke="#2B3E66" stroke-width="2"/>
+</svg>

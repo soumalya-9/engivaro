@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="166" viewBox="0 0 900 166" role="img" aria-labelledby="title description">
+  <title id="title">Engivaro Early Access performance</title>
+  <desc id="description">391 milliseconds median cold activity display, 147 MiB median idle memory, and 8.3 tokens per second in one offline AI benchmark.</desc>
+  <rect x="1" y="1" width="898" height="164" rx="20" fill="#0E1931" stroke="#263758" stroke-width="2"/>
+  <path d="M300 28v110m300-110v110" stroke="#293B62" stroke-width="2"/>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <g fill="#F3F6FF" font-size="39" font-weight="700">
+      <text x="150" y="76">391 ms</text>
+      <text x="450" y="76">147 MiB</text>
+      <text x="750" y="76">8.3 tokens/s</text>
+    </g>
+    <g fill="#BDC9EE" font-size="23">
+      <text x="150" y="121">Cold activity display</text>
+      <text x="450" y="121">Idle memory</text>
+      <text x="750" y="121">Offline AI</text>
+    </g>
+  </g>
+</svg>
