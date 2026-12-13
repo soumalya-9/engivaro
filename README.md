@@ -17,6 +17,8 @@
 
 ## Install
 
+Visit the [official Engivaro website](https://soumalya-9.github.io/engivaro/) for screenshots, installation help and release information.
+
 1. Download the **44.34 MiB** signed APK onto an **ARM64 Android** phone. Early Access is **1.0.0-rc.1**, build **42**, and requires Android 7.0 or later. It was tested on Android 12.
 2. Compare the APK's SHA-256 with the [published checksum](https://github.com/soumalya-9/engivaro/releases/download/v1.0.0-rc.1/SHA256SUMS). Open the APK and follow Android's installer prompts.
 3. Open Engivaro. Onboarding is optional and no account is required.

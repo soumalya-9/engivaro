@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engivaro — Engineer your future.</title>
+  <meta name="description" content="A free, offline-first Android workspace for engineering students. Calculate, simulate circuits, organise coursework and study with optional on-device AI.">
+  <meta name="theme-color" content="#0B1221">
+  <link rel="canonical" href="https://soumalya-9.github.io/engivaro/">
+  <link rel="icon" type="image/svg+xml" href="media/engivaro-mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Engivaro">
+  <meta property="og:title" content="Engivaro — Engineer your future.">
+  <meta property="og:description" content="Engineering calculators, circuit simulation, academic tools and optional offline AI in one free Android workspace.">
+  <meta property="og:url" content="https://soumalya-9.github.io/engivaro/">
+  <meta property="og:image" content="https://soumalya-9.github.io/engivaro/media/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Engivaro logo, royal blue on dark navy, with the tagline Engineer your future.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engivaro — Engineer your future.">
+  <meta name="twitter:description" content="A free, offline-first Android workspace for engineering students.">
+  <meta name="twitter:image" content="https://soumalya-9.github.io/engivaro/media/social-preview.png">
+  <meta name="twitter:image:alt" content="Engivaro — Engineer your future.">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./"><img src="media/engivaro-mark.svg" alt="" width="36" height="36">Engivaro</a>
+      <nav aria-label="Main navigation">
+        <a href="#tools">Explore</a>
+        <a href="#install">Install</a>
+        <a href="#releases">Releases</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="release-label"><span></span> v1.0 Early Access · Android</p>
+          <h1 id="hero-title">Engineer<br>your <em>future.</em></h1>
+          <p class="lead">Calculate, simulate circuits and organise coursework in one free, offline-first Android workspace.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/soumalya-9/engivaro/releases/download/v1.0.0-rc.1/Engivaro-v1.0.0-rc.1-arm64.apk">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
+              Download Android APK
+            </a>
+            <a class="button quiet" href="#tools">Explore the tools <span aria-hidden="true">↘</span></a>
+          </div>
+          <p class="build-meta">44.34 MiB · ARM64 · Android 7.0 minimum</p>
+        </div>
+        <figure class="hero-preview">
+          <div class="preview-orbit" aria-hidden="true"></div>
+          <div class="phone">
+            <img src="media/scientific-calculator.png" width="1080" height="2400" alt="Engivaro’s scientific calculator in dark mode, showing seven plus five equals twelve" fetchpriority="high">
+          </div>
+          <figcaption><span></span> Scientific calculator <small>Android capture</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap benchmarks" aria-labelledby="performance-title">
+      <h2 id="performance-title">Measured on Android</h2>
+      <dl class="metric-row">
+        <div><dt>Cold activity display</dt><dd>391 <small>ms</small></dd></div>
+        <div><dt>Idle app memory</dt><dd>147 <small>MiB</small></dd></div>
+        <div><dt>Offline AI generation</dt><dd>8.3 <small>tokens/s</small></dd></div>
+      </dl>
+      <p class="fine">Early Access build 42 on one Redmi Note 9 Pro Max running Android 12. Startup and idle PSS are medians of three samples. AI throughput is from one local-model benchmark. Results vary by device and model.</p>
+    </section>
+
+    <section class="wrap section" id="tools">
+      <div class="section-head">
+        <h2>From equations<br>to coursework.</h2>
+        <p>Explore the tools included in Engivaro. Screens are actual Android captures from the validation series.</p>
+      </div>
+      <div class="showcase">
+        <article class="feature">
+          <div class="feature-copy">
+            <h3>Engineering tools</h3>
+            <p>Solve discipline-specific problems, look up formulas with worked examples, and move results into the calculator or unit converter where supported.</p>
+          </div>
+          <a class="shot shot-light" href="media/tools-light.png"><img src="media/tools-light.png" width="1080" height="2400" loading="lazy" decoding="async" alt="The light-theme Tools screen with engineering disciplines, the circuit simulator and unit converter"></a>
+        </article>
+        <article class="feature">
+          <div class="feature-copy">
+            <h3>Circuit simulator</h3>
+            <p>Build schematics and explore DC, AC, frequency sweeps and transient waveforms with educational circuit models.</p>
+          </div>
+          <a class="shot" href="media/circuit.png"><img src="media/circuit.png" width="780" height="1688" loading="lazy" decoding="async" alt="Voltage-divider circuit on the simulator’s schematic canvas"></a>
+        </article>
+        <article class="feature">
+          <div class="feature-copy">
+            <h3>Offline AI</h3>
+            <p>Ask questions and prepare study material from text with an optional local model. Engivaro separates calculator results from AI explanations.</p>
+          </div>
+          <a class="shot" href="media/offline-ai.png"><img src="media/offline-ai.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Offline AI chat with a sample Ohm’s law explanation"></a>
+        </article>
+        <article class="feature">
+          <div class="feature-copy">
+            <h3>Academic workspace</h3>
+            <p>Plan classes manually, track attendance, calculate SGPA and CGPA, and keep notes and PDFs together.</p>
+          </div>
+          <a class="shot shot-light" href="media/academic-home.png"><img src="media/academic-home.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Home screen with upcoming classes, attendance, GPA and notes shortcuts"></a>
+        </article>
+        <article class="calculator-callout">
+          <div><h3>Scientific calculator</h3><p>Work with exact fractions, complex numbers, matrices, calculus and statistics.</p></div>
+          <a class="text-link" href="media/scientific-calculator.png">View calculator screenshot <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="install">
+      <div class="section-head">
+        <h2>Install Engivaro.</h2>
+        <p>Early Access <strong>1.0.0-rc.1</strong> · Build 42</p>
+      </div>
+      <div class="install-grid">
+        <ol class="steps">
+          <li><strong>Download the signed APK.</strong> Use the official <a href="https://github.com/soumalya-9/engivaro/releases/tag/v1.0.0-rc.1">GitHub release</a> and compare the file with its <a href="https://github.com/soumalya-9/engivaro/releases/download/v1.0.0-rc.1/SHA256SUMS">published SHA-256 checksum</a>.</li>
+          <li><strong>Open the APK on your Android phone.</strong> If prompted, allow installation from the app opening the APK. You can turn that permission off afterward.</li>
+          <li><strong>Open Engivaro.</strong> Onboarding is optional and there is no account to create.</li>
+        </ol>
+        <aside class="info">
+          <h3>System requirements</h3>
+          <ul><li>ARM64 Android device</li><li>Android 7.0 or later</li><li>Additional storage and memory for optional AI models</li></ul>
+          <p>Validation used Android 12. Runtime compatibility on devices with 16 KiB memory pages is unverified.</p>
+          <a class="text-link" href="https://github.com/soumalya-9/engivaro/blob/main/INSTALL.md">Full install and migration guide <span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap section" id="releases">
+      <div class="section-head"><h2>Release history.</h2><a class="text-link" href="https://github.com/soumalya-9/engivaro/releases">All GitHub releases <span aria-hidden="true">↗</span></a></div>
+      <article class="release-entry">
+        <div><p class="fine"><time datetime="2026-12-11">11 December 2026</time></p><h3>v1.0 Early Access</h3><p class="fine">Production-signed ARM64 pre-release · Build 42</p></div>
+        <a class="text-link" href="https://github.com/soumalya-9/engivaro/releases/tag/v1.0.0-rc.1">Read the release notes <span aria-hidden="true">↗</span></a>
+      </article>
+      <aside class="limitations" aria-labelledby="limits-title">
+        <h3 id="limits-title">Early Access limitations</h3>
+        <ul>
+          <li>Automatic timetable recognition failed production validation. Add and edit classes manually in Schedule.</li>
+          <li>Scanned-document OCR failed on the production test fixture. Text-based PDF rendering and indexing passed. Both OCR fixes are planned for v1.0.1.</li>
+          <li>The APK and its native libraries passed 16 KiB alignment checks. ARM64 runtime compatibility on 16 KiB devices remains unverified.</li>
+          <li>Manual TalkBack speech and focus validation is deferred.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="wrap section faq" id="faq">
+      <h2>Frequently asked questions.</h2>
+      <details><summary>Is Engivaro free?</summary><p>Yes. Engivaro is free and works without an account or subscription.</p></details>
+      <details><summary>Does it work without internet access?</summary><p>Calculators, simulations, academic tools, notes and PDF reading run locally. AI works offline after a compatible model is installed. You can download a model or import one from local storage.</p></details>
+      <details><summary>Can I update my debug installation directly?</summary><p>Android requires a compatible signing certificate for in-place updates. Export and verify a full backup with PDFs before removing a debug-signed build. Reimport your AI models separately. <a href="https://github.com/soumalya-9/engivaro/blob/main/INSTALL.md">Read the migration guide.</a></p></details>
+      <details><summary>Where does my data go?</summary><p>Academic records, notes, PDFs and AI conversations are stored on your device. Manual backup files are unencrypted. See the <a href="privacy/">privacy policy</a> for optional downloads, sharing and SDK network activity.</p></details>
+    </section>
+
+    <section class="wrap section feedback" id="feedback">
+      <div><h2>Share your feedback.</h2><p>Include your Android version, Engivaro build and steps to reproduce. Keep personal records and backups out of public issues.</p></div>
+      <a class="button quiet" href="https://github.com/soumalya-9/engivaro/issues/new">Report an issue <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div><a class="brand" href="./"><img src="media/engivaro-mark.svg" alt="" width="30" height="30">Engivaro</a><p>Created by Soumalya Gantait.</p></div>
+      <nav aria-label="Footer navigation"><a href="privacy/">Privacy policy</a><a href="https://github.com/soumalya-9/engivaro/tree/main/licenses">Third-party licences</a><a href="https://github.com/soumalya-9/engivaro">GitHub</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

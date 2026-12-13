@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <title>Engivaro — Engineer your future.</title>
+  <defs>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#2b416f" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <path d="M0 0h1200v630H0z" fill="#0b1221"/>
+  <path d="M875 0h325v630H654z" fill="#142240"/>
+  <path d="M875 0h325v630H654z" fill="url(#grid)"/>
+  <path d="M0 0h1200v9H0z" fill="#3158e8"/>
+  <g transform="translate(80 75) scale(1.1)">
+    <path d="M19 2H53Q70 2 70 19V53Q70 70 53 70H19Q2 70 2 53V19Q2 2 19 2Z" fill="#fff"/>
+    <path d="M36 24 23 54M36 24 49 54M25 40H47M36 14v4M36 24m-5 0a5 5 0 1 0 10 0a5 5 0 1 0-10 0" fill="none" stroke="#3158e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="182" y="127" fill="#f3f6ff" font-size="41" font-weight="700">Engivaro</text>
+    <text x="74" y="293" fill="#f3f6ff" font-size="120" font-weight="760" letter-spacing="-7">Engineer</text>
+    <text x="74" y="411" fill="#a9bcff" font-size="120" font-weight="760" letter-spacing="-7">your future.</text>
+    <text x="83" y="497" fill="#b1bfd6" font-size="30">The offline Android workspace for engineering students.</text>
+  </g>
+  <g fill="none" stroke-width="2">
+    <circle cx="982" cy="315" r="112" stroke="#2b416f" stroke-dasharray="4 7"/>
+    <circle cx="982" cy="315" r="88" stroke="#6387ff"/>
+    <path d="M804 385h91l43-70h88l49-63h125m-218 152v86h146" stroke="#6387ff"/>
+  </g>
+  <g fill="#a9bcff"><circle cx="895" cy="385" r="5"/><circle cx="1075" cy="252" r="5"/><circle cx="982" cy="490" r="5"/></g>
+</svg>
