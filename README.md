@@ -7,8 +7,8 @@
 <p align="center">Work through equations, simulate circuits and keep classwork organised on your Android phone.</p>
 
 <p align="center">
-  <a href="https://github.com/soumalya-9/engivaro/releases/download/v1.0.0-rc.1/Engivaro-v1.0.0-rc.1-arm64.apk"><img src="assets/download-android.svg" alt="Download the signed Android APK" width="208"></a>
-  <a href="https://github.com/soumalya-9/engivaro/releases/tag/v1.0.0-rc.1"><img src="assets/early-access.svg" alt="View v1.0 Early Access release and checksum" width="158"></a>
+  <a href="https://github.com/soumalya-9/engivaro/releases/download/v1.0.1/Engivaro-v1.0.1-arm64.apk"><img src="assets/download-android.svg" alt="Download the signed Android APK" width="208"></a>
+  <a href="https://github.com/soumalya-9/engivaro/releases/tag/v1.0.1"><img src="assets/early-access.svg" alt="View v1.0.1 Early Access release and checksum" width="158"></a>
 </p>
 
 <p align="center">
@@ -19,17 +19,23 @@
 
 Visit the [official Engivaro website](https://soumalya-9.github.io/engivaro/) for screenshots, installation help and release information.
 
-1. Download the **44.34 MiB** signed APK onto an **ARM64 Android** phone. Early Access is **1.0.0-rc.1**, build **42**, and requires Android 7.0 or later. It was tested on Android 12.
-2. Compare the APK's SHA-256 with the [published checksum](https://github.com/soumalya-9/engivaro/releases/download/v1.0.0-rc.1/SHA256SUMS). Open the APK and follow Android's installer prompts.
+1. Download the **44.41 MiB** signed APK onto an **ARM64 Android** phone. Early Access **1.0.1**, build **43**, requires Android 7.0 or later. It was tested on Android 12.
+2. Compare the APK's SHA-256 with the [published checksum](https://github.com/soumalya-9/engivaro/releases/download/v1.0.1/SHA256SUMS). Open the APK and follow Android's installer prompts.
 3. Open Engivaro. Onboarding is optional and no account is required.
 
-Coming from a debug-signed build? Export and verify a full backup before removing it. [Installation, checksum and migration instructions](INSTALL.md)
+Updating the production-signed RC1? Export a fresh backup, then install 1.0.1 over it. Debug-signed builds require migration. [Installation, checksum and migration instructions](INSTALL.md)
+
+## New in 1.0.1
+
+- Restored offline OCR for scanned timetables and scanned pages in Study.
+- Improved recognition of merged periods and parallel lab groups. Review the timetable preview before saving.
+- Added manual and optional automatic GitHub update checks in Settings. [Release notes](RELEASE_NOTES.md)
 
 ## Features
 
 - **Calculate.** Work with fractions, complex numbers, matrices, calculus and statistics. Use discipline-specific calculators, convert units and look up formulas with worked examples.
 - **Simulate circuits.** Build schematics and explore DC, AC, frequency sweeps and transient waveforms with educational component models.
-- **Manage coursework.** Plan classes with the manual timetable editor, track attendance, and calculate SGPA and CGPA. Organise notes and PDFs and export a local backup.
+- **Manage coursework.** Import and review scanned timetables or enter classes manually. Track attendance, calculate SGPA and CGPA, organise notes and PDFs, and export a local backup.
 - **Study offline.** Import or download an optional local AI model for chat and text-based study materials. Verified calculator outputs are identified separately from AI explanations.
 
 ## Screenshots
@@ -52,10 +58,12 @@ Measured on one Redmi Note 9 Pro Max running Android 12 with Early Access build 
 
 ## Known limitations
 
-- **Automatic timetable recognition** failed production validation. Use Schedule to add and edit classes manually.
-- **Scanned-document OCR** did not extract readable text from the production test fixture. Text-based PDF rendering and indexing passed.
+- **OCR** can misread labels and times on difficult scans. Use the editable preview to correct entries before saving.
+- **Offline AI** can give incorrect answers. Installed-model retention during updates remains unverified. Backup files exclude model weights.
+- **Update checks** handled GitHub rate limiting. Successful live metadata retrieval inside the signed app remains unverified.
 - **ARM64 with 16 KiB memory pages** passed APK and native library alignment checks. Runtime compatibility remains unverified.
 - **Manual TalkBack speech and focus** validation is deferred.
+- **Play Protect** warning status for this build remains unverified.
 
 [Early Access release notes](RELEASE_NOTES.md)
 
@@ -84,13 +92,12 @@ Backups can include saved conversations. Model files and document indexes are st
 
 ## Roadmap
 
-- **v1.0.1** Restore automatic timetable recognition and scanned-document OCR, and retest both in a production build.
 - **Compatibility** Validate the signed ARM64 APK on a device with 16 KiB memory pages.
 - **Accessibility** Complete the deferred manual TalkBack speech and focus review.
 
 ## Privacy
 
-Academic records, notes, PDFs and AI conversations are stored on your device. The policy explains optional model downloads, manual backups, sharing and SDK network activity. [Privacy policy](PRIVACY.md) · [Third-party licences](licenses/)
+Academic records, notes, PDFs and AI conversations are stored on your device. The policy explains GitHub update checks, optional model downloads, manual backups, sharing and SDK network activity. [Privacy policy](PRIVACY.md) · [Third-party licences](licenses/)
 
 ## Feedback
 

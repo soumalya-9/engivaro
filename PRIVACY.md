@@ -1,7 +1,6 @@
 # Engivaro privacy notice
 
-Effective date — 11 December 2026.
-
+Effective date — 13 December 2026.
 
 ## What stays on your device
 
@@ -15,6 +14,8 @@ AI answers, document extraction, OCR, search and indexing run on your device. En
 
 Optional model downloads start when you choose to download a model. They use HTTPS and contact Hugging Face or its download infrastructure, which can receive normal request information such as your IP address and the requested file. Engivaro checks each curated model download against the file size and SHA-256 digest listed in the app. You can also import a local model and use an installed model offline. [Hugging Face privacy policy](https://huggingface.co/privacy)
 
+When the app is open and online, Engivaro checks the public GitHub releases API for updates. Automatic checks are enabled by default and can be turned off in Settings. You can also check manually. GitHub receives standard network information such as your IP address and the request metadata. Engivaro compares your installed version and device architecture locally. It does not send either value, your academic records, documents or AI conversations to GitHub for update checks. If you choose to download an update, your browser opens the official GitHub APK link and Android asks you to confirm installation. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
 ## Backups and sharing
 
 Manual backups can contain academic records, notes, settings and saved AI conversations. You choose whether to include PDF files. Downloaded models and document indexes stay outside the backup. Backup files are unencrypted and readable by anyone with access to them. Integrity checks help detect corruption. Engivaro shows a preview before replacing records and asks you to confirm. Engivaro configures Android to exclude its private data from Android-managed backup and device transfer.
@@ -23,6 +24,6 @@ You choose where to save or share files. If you choose an online file provider o
 
 ## Reminders and questions
 
-Class reminders are scheduled on the device. Engivaro uses notification and alarm permissions for delivery and restores scheduling after device restart where Android allows it. Internet permission supports optional model downloads and network activity by bundled SDKs.
+Class reminders are scheduled on the device. Engivaro uses notification and alarm permissions for delivery and restores scheduling after device restart where Android allows it. Internet permission supports update checks, optional model downloads and network activity by bundled SDKs.
 
 For privacy questions, contact engivaro@outlook.com.
