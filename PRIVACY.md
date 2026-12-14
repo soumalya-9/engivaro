@@ -1,6 +1,6 @@
 # Engivaro privacy notice
 
-Effective date — 13 December 2026.
+Effective date — 15 December 2026. Applies to Engivaro v1.0.2.
 
 ## What stays on your device
 
@@ -18,7 +18,11 @@ When the app is open and online, Engivaro checks the public GitHub releases API 
 
 ## Backups and sharing
 
-Manual backups can contain academic records, notes, settings and saved AI conversations. You choose whether to include PDF files. Downloaded models and document indexes stay outside the backup. Backup files are unencrypted and readable by anyone with access to them. Integrity checks help detect corruption. Engivaro shows a preview before replacing records and asks you to confirm. Engivaro configures Android to exclude its private data from Android-managed backup and device transfer.
+Manual backups can contain academic records, notes, settings and saved AI conversations. You choose whether to include PDF files. Downloaded models and document indexes stay outside the backup.
+
+Engivaro encrypts new backups by default using AES-256-GCM and the password you choose. Password verification and encryption take place on your device. Engivaro does not store your backup password, and it cannot recover a forgotten password. You can choose an unencrypted export, and you can still restore older unencrypted backups. Anyone with access to an unencrypted archive can read it.
+
+Engivaro verifies the backup and shows a preview before asking you to confirm replacement of your records. It keeps a temporary local recovery copy during restoration. Engivaro configures Android to exclude its private data from Android-managed backup and device transfer.
 
 You choose where to save or share files. If you choose an online file provider or another app, that provider handles the transferred content under its own terms. Email and Instagram links open the relevant app or website when you select them. If you email Engivaro, the recipient receives your address and the information you choose to send so they can respond.
 
